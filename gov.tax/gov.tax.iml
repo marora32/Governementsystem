@@ -6,6 +6,8 @@
       <sourceFolder url="file://$MODULE_DIR$/src" isTestSource="false" />
     </content>
     <orderEntry type="inheritedJdk" />
+    <orderEntry type="module" module-name="gov.nationalid" />
+    <orderEntry type="module" module-name="gov.common" />
     <orderEntry type="sourceFolder" forTests="false" />
   </component>
 </module>
