@@ -4,6 +4,7 @@
     <modules>
       <module fileurl="file://$PROJECT_DIR$/Governementsystem.iml" filepath="$PROJECT_DIR$/Governementsystem.iml" />
       <module fileurl="file://$PROJECT_DIR$/gov.common/gov.common.iml" filepath="$PROJECT_DIR$/gov.common/gov.common.iml" />
+      <module fileurl="file://$PROJECT_DIR$/gov.nationalid/gov.nationalid.iml" filepath="$PROJECT_DIR$/gov.nationalid/gov.nationalid.iml" />
     </modules>
   </component>
 </project>
