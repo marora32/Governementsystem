@@ -3,6 +3,7 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/Governementsystem.iml" filepath="$PROJECT_DIR$/Governementsystem.iml" />
+      <module fileurl="file://$PROJECT_DIR$/gov.common/gov.common.iml" filepath="$PROJECT_DIR$/gov.common/gov.common.iml" />
     </modules>
   </component>
 </project>
